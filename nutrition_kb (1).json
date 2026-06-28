@@ -1,0 +1,27 @@
+{
+  "Rice": {
+    "calories": 200,
+    "notes": "White rice has a high glycemic index (GI ~72), causing rapid blood sugar spikes. For diabetics or low-carb diets, recommend replacing with brown rice, cauliflower rice, or reducing portion to half a scoop. Provides quick energy but limited micronutrients.",
+    "warning": "Carbohydrate heavy. High GI. Portion control critical for diabetic users."
+  },
+  "Meat": {
+    "calories": 250,
+    "notes": "Cai Fan meat dishes are often deep-fried or braised in soy-based sauces, making them high in saturated fats and sodium. Good source of complete protein and iron. High-protein diet users should prioritise grilled or steamed options where available.",
+    "warning": "Monitor cholesterol and blood pressure. High sodium content from sauces."
+  },
+  "Vegetable": {
+    "calories": 80,
+    "notes": "Provides dietary fibre, vitamins C and K, and antioxidants. At hawker centres, vegetables are typically stir-fried in vegetable oil, which adds hidden calories. Despite this, vegetables remain the most nutrient-dense item relative to calorie cost on a Cai Fan plate.",
+    "warning": "Check for oil content. May contain high sodium from oyster or soy sauce seasoning."
+  },
+  "Tofu": {
+    "calories": 120,
+    "notes": "Excellent plant-based protein source containing all essential amino acids. Lower in saturated fat than most Cai Fan meat options. Suitable for vegan and vegetarian users. Soft tofu varieties are easy to chew, making them suitable for elderly users with reduced dexterity.",
+    "warning": "Relatively safe for most diets. Check for deep-fried preparations which increase calorie count."
+  },
+  "Egg": {
+    "calories": 90,
+    "notes": "Whole eggs provide high-quality protein, choline, and fat-soluble vitamins A, D, E and K. One egg contributes approximately 186 mg dietary cholesterol. For heart health, yolk intake should be moderated. Egg whites are a safe high-protein option for cholesterol-conscious users.",
+    "warning": "Contains dietary cholesterol. Limit to 1 egg per day for users with cardiovascular concerns."
+  }
+}
